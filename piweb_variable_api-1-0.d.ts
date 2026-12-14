@@ -2299,12 +2299,12 @@ declare module "piweb/data/wellknown_keys" {
 
 
 declare module "piweb/package" {
-	
+
 }
 
 
 declare module "piweb/package/package" {
-	
+
 }
 
 
@@ -2480,12 +2480,12 @@ declare module "piweb/resources/path" {
 
 
 declare module "piweb/tips" {
-	
+
 }
 
 
 declare module "piweb/tips/package" {
-	
+
 }
 
 
@@ -2926,7 +2926,7 @@ declare module "iter" {
         setSymmetricDifference(other: Iterable<T>, comparer?: Comparer<T>): Iter<T>;
         setDifference(other: Iterable<T>, comparer?: Comparer<T>): Iter<T>;
 		interleave<U>(other: Iterable<U>): Iter<(T | U)>;
-		
+
 		/**
 		 * Returns an index-value-pair for each value in this iter.
 		 * @example
